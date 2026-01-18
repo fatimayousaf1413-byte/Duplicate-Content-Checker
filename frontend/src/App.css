@@ -1,0 +1,179 @@
+/* GLOBAL */
+* {
+  box-sizing: border-box;
+  font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont;
+}
+
+body {
+  background: #0b0f14;
+  color: #e5e7eb;
+}
+
+/* MAIN CONTAINER */
+.checker {
+  min-height: 100vh;
+  padding: 40px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  animation: pageFade 1.2s ease forwards;
+}
+
+/* HEADINGS */
+.checker h1 {
+  color: #37b668;
+  font-size: 48px;
+  font-weight: 700;
+  line-height: 1.2;
+  margin: 0;
+  animation: slideUp 1.2s ease forwards;
+}
+
+.checker h1:last-child {
+  margin-bottom: 10px;
+}
+
+.checker p {
+  max-width: 600px;
+  font-size: 16px;
+  color: #9ca3af;
+  margin-bottom: 40px;
+  animation: fadeIn 2s ease forwards;
+}
+
+/* INPUT WRAPPER */
+.input-wrapper {
+  width: 100%;
+  max-width: 520px;
+  position: relative;
+  margin-bottom: 20px;
+  animation: slideUp 1.5s ease forwards;
+}
+
+.input-wrapper input {
+  width: 100%;
+  padding: 16px 18px 16px 50px;
+  background: transparent;
+  border: 2px solid #37b668;
+  border-radius: 12px;
+  color: #ffffff;               /* ✅ FIXED TYPING COLOR */
+  font-size: 16px;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+.input-wrapper input::placeholder {
+  color: #6b7280;
+}
+
+.input-wrapper input:focus {
+  border-color: #4ade80;
+  background: rgba(55, 182, 104, 0.05);
+}
+
+/* PLUS ICON */
+.plus-icon {
+  position: absolute;
+  left: 16px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 22px;
+  color: #37b668;
+  pointer-events: none;
+}
+
+/* BUTTON */
+.checker button {
+  margin-top: 15px;
+  padding: 14px 40px;
+  font-size: 16px;
+  font-weight: 600;
+  background: #37b668;
+  color: #ffffff;
+  border: none;
+  border-radius: 7px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.checker button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 30px rgba(55, 182, 104, 0.35);
+}
+
+.checker button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* RESULTS */
+.checker-result {
+  margin-top: 50px;
+  width: 100%;
+  max-width: 700px;
+}
+
+.checker-result > div {
+  background: #111827;
+  border: 1px solid #1f2937;
+  border-radius: 14px;
+  padding: 20px;
+  margin-bottom: 20px;
+  text-align: left;
+  animation: fadeIn 0.8s ease forwards;
+}
+
+.checker-result a {
+  color: #4ade80;
+  font-weight: 600;
+  text-decoration: none;
+  word-break: break-all;
+}
+
+.checker-result a:hover {
+  text-decoration: underline;
+}
+
+.checker-result p {
+  margin: 8px 0;
+  font-size: 14px;
+  color: #d1d5db;
+}
+
+/* ANIMATIONS */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes pageFade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+  .checker h1 {
+    font-size: 34px;
+  }
+}

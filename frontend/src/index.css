@@ -1,0 +1,66 @@
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&family=Outfit:wght@100..900&family=Playfair:ital,opsz,wght@0,5..1200,300..900;1,5..1200,300..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Sniglet:wght@400;800&family=Sofia&family=Solway:wght@300;400;500;700;800&family=Sora:wght@100..800&family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Fredoka,  'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #080808;
+    color: white;
+}
+
+.checker {
+    width: 100%;
+}
+
+/* wrapper */
+.input-wrapper {
+    position: relative;
+    width: 100%;
+    max-width: 600px;
+}
+
+/* plus icon */
+.plus-icon {
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 20px;
+    font-weight: 600;
+    color: #37b668;
+    pointer-events: none;
+}
+
+/* input field */
+.checker input {
+    width: 100%;
+    padding: 14px 16px 14px 45px;
+    font-size: 16px;
+    color: #222;
+
+    background: transparent;
+    border: 2px solid #37b668;
+    border-radius: 10px;
+
+    outline: none;
+    transition: all 0.3s ease;
+    margin-top: 50px;
+}
+
+/* placeholder */
+.checker input::placeholder {
+    color: white;
+    font-weight: 500;
+}
+
+/* focus state */
+.checker input:focus {
+    border-color: #2e9c58;
+    background: rgba(55, 182, 104, 0.05);
+}
+
+/* hover */
+.checker input:hover {
+    border-color: #2e9c58;
+}
